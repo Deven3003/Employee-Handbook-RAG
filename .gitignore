@@ -1,0 +1,18 @@
+.env
+.env.*
+!.env.example
+
+#python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+#virtual env
+
+.venv/
+env/
+
+*.faiss
+*.index
+
