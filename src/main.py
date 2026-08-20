@@ -1,30 +1,30 @@
-from loader import load_pdf
-from chunker import create_chunks
-from embeddings import create_embeddings
-from vector_store import create_faiss_index
+#from loader import load_pdf
+#from chunker import create_chunks
+#from embeddings import create_embeddings
+#from vector_store import create_faiss_index
 from retriever import retrieve_chunks
 from generator import generate_answer
 
-print("inside main")
-pdf_path ="../data/documents/DKT-Employee-Handbook-12.23.pdf"
-print("PATH for PDF LOADER IS ::",pdf_path)
-text = load_pdf(pdf_path)
+# print("inside main")
+# pdf_path ="../data/documents/DKT-Employee-Handbook-12.23.pdf"
+# print("PATH for PDF LOADER IS ::",pdf_path)
+# text = load_pdf(pdf_path)
 
-chunks = create_chunks(text)
+# chunks = create_chunks(text)
 
          
-embeddings = create_embeddings(chunks)
+# embeddings = create_embeddings(chunks)
 
-print("Total Charecters ::",len(text))
-print("Total chunks ::",len(chunks))
-print("Total embeddings ::",len(embeddings))
-print("Vecor Dimensions ::",len(embeddings[0]))
+# print("Total Charecters ::",len(text))
+# print("Total chunks ::",len(chunks))
+# print("Total embeddings ::",len(embeddings))
+# print("Vecor Dimensions ::",len(embeddings[0]))
 
-index =create_faiss_index(embeddings)
+# index =create_faiss_index(embeddings)
 
-print("FAISS vectors ::",index.ntotal)
+# print("FAISS vectors ::",index.ntotal)
 
-query = input("Please Ask your Query ::::")
+# query = input("Please Ask your Query ::::")
 
 #retrive relevant chunks
 

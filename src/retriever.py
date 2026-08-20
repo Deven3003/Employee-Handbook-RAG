@@ -1,8 +1,12 @@
 import numpy as np
 
-from embeddings import model
+from src.embeddings import model
+from src.logger import logger
+
+logger.info("Retrival Started.....")
 
 def retrieve_chunks(query, index, chunks,top_k=3):
+    logger.info("Query Recived   :%S:",query)
     query_embeddings =model.encode([query])
 
     query_vector = np.array(query_embeddings).astype("float32")

@@ -16,3 +16,4 @@ env/
 *.faiss
 *.index
 
+*.log
